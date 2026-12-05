@@ -32,3 +32,49 @@ function App() {
   );
 }
 export default App;
+import React from 'react';
+import ReactDOM from 'react-dom';
+import './index.css';
+import App from './App';
+import reportWebVitals from './reportWebVitals';
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+<App/>
+ );
+reportWebVitals();
+<h1> { Expression to be evaluated } </h1>
+<h1> {" Content to be displayed "} </h1>
+
+function App() {
+  let count = 5;
+  return (
+    <>
+      <h1>{count}</h1>
+      <h2>{count * count}</h2>
+    </>
+  );
+}
+export default App;
+function App() {
+    let name = {
+      firstName: "John",
+      lastName: "Doe",
+    };
+    return (
+      <>
+        <h1>
+          {name.firstName} {name.lastName}
+        </h1>
+      </>
+    );
+  }
+  export default App;
+  
+function App() {
+  return (
+    <>
+      <h1>Welcome to React</h1>
+    </>
+  );
+}
+export default App;
